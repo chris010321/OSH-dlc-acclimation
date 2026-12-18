@@ -8,9 +8,9 @@ shelter 바깥에서 출발한 마우스는 얼마 만에 shelter 안에 들어�
 ## 구성
 | 파일 | 내용 |
 |---|---|
-| `Pipeline/1.DLC_pipeline_Labeling.ipynb` | DeepLabCut 프레임 추출, 레이블링, 학습 데이터셋 생성, 모델 학습 |
-| `Pipeline/2.DLC_pipeline_Analysis.ipynb` | 모델 학습·평가, 영상 분석, 예측 필터링, 라벨 영상 생성 |
-| `Pipeline/9.Acclimation_Latency_Day0.ipynb` | 추적 좌표로 잠복기를 계산하고 그림·CSV를 만드는 노트북 (실행 결과 포함) |
+| `1.DLC_pipeline_Labeling_Github.ipynb` | DeepLabCut 프레임 추출, 레이블링 |
+| `2.DLC_pipeline_Analysis_Github.ipynb` | 학습 데이터셋 생성, 모델 학습·평가, 영상 분석, 예측 필터링, 라벨 영상 생성 |
+| `9.Acclimation_Latency_Day0.ipynb` | 추적 좌표로 잠복기를 계산하고 그림·CSV를 만드는 노트북 (실행 결과 포함) |
 
 ## 잠복기 계산 방법 (9번 노트북)
 - 사용 부위: `neck`(몸통 위치), `nose`, `R_ear`, `L_ear`(머리 방향)
